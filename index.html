@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Document</title>
+</head>
+<style>
+    body{
+        font-family:'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif
+    }
+* {
+        box-sizing: border-box;
+}
+
+header, footer, section, aside, main{
+        padding: 1em;
+}
+
+header{
+        color: rgb(209, 173, 255);
+        background-color:  #e4e4e4;
+        flex-grow: 1;
+        max-height: 100px;
+}
+footer {
+        text-align: center;
+        color: white;
+        background-color:  #ca9cff;
+        flex-grow: 1;
+        max-height: 50px;
+}
+
+aside{
+        display: flex;
+        justify-content:start;
+        color: #212121;
+        background-color: #fcf3f3;
+        flex-grow: 3;
+}
+section{
+        background-color: #FF4081;
+        color: white;
+        flex-grow: 1;
+        margin: 0.5em;
+}
+
+main{
+        background-color: #ffffff;
+        color: rgb(0, 0, 0);
+        flex-grow: 7;
+}
+
+body{
+        display: flex;
+        flex-direction: column;
+        background-color: #FFFFFF;
+        height: 100vh;
+        width: 100vw;
+        margin:0;
+}
+
+.row{
+        display: flex;
+        flex-direction: row;
+}
+
+div.row{
+        flex-grow: 8;
+}
+
+.col{
+        display: flex;
+        flex-direction: column;
+}
+.col img{
+    justify-content: center;
+}
+
+@media screen and (max-width: 600px) {
+  div.row{
+                flex-direction: column;
+        }
+}
+table {
+  font-family: Arial, Helvetica, sans-serif;
+  border-collapse: collapse;
+  width: 100%;
+}
+td, th {
+  border: 1px solid #ddd;
+  padding: 8px;
+}
+
+tr{
+    background-color: white;
+}
+tr:hover {background-color: #fce0ff;}
+
+</style>
+<body>
+
+<header>
+    <h2>Dog API</h2>
+    
+</header>
+<div class="row">
+    <aside class="col">
+
+     <img src="notadog.jpeg" alt="cat" style="height: 350px;" width="350px;">
+
+
+    <h2>API</h2>
+
+    <table>
+    <tbody>
+    <tr>
+    <td>Documentation</td>
+    </tr>
+    <tr>
+    <td>Breeds List</td>
+    </tr>
+    </tbody>
+    <tfoot>
+    <tr>
+    <td>About</td>                          
+    </tr>
+    <tr>
+        <td>Submit Your Dog</td>
+    </tr>
+    </tfoot>
+        </table>
+        </aside>
+
+        <main>
+            <h2>The internet's biggest collection of open source dog pictures</h2>
+            <p>Read our documentation to find out more or try it out for yourself below.</p><br>
+            <p>Want to add your dog to the collection? Submit your photos as a pull request here.</p><br>
+            <p>Need more dog in your life? Get issue 1 of Dog CEO Zine - a quarterly business and lifestyle magazine for the modern dog. 
+            Featuring an exclusive interview with Scottie the Monopoly dog. 
+            Order your copy from Side Orders Publishing. Ships worldwide.</p>
+        
+        <input type="text"
+        </main>
+        
+</div>
+
+<footer>Liam Young 816037935 Mock Lab Exam</footer>
+
+        
+</body>
+</html>
